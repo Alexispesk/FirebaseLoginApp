@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.firebaseauthlogin.app-mergeDebugResources-49:/values-v25/values-v25.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Alexis sK\\.gradle\\caches\\transforms-4\\7f78fee643a78436cd8b40af17b46c4a\\transformed\\appcompat-1.7.0\\res\\values-v25\\values-v25.xml",
+                    "from": {
+                        "startLines": "2,3,4,6",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,126,209,308",
+                        "endLines": "2,3,5,7",
+                        "endColumns": "70,82,12,12",
+                        "endOffsets": "121,204,303,414"
+                    }
+                }
+            ]
+        }
+    ]
+}
